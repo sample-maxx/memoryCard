@@ -1,0 +1,107 @@
+@font-face {
+    font-family: 'modak';
+    src: url('../fonts/Modak/modak-webfont.woff2') format('woff2'),
+         url('../fonts/Modak/modak-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+@font-face {
+    font-family: 'pincoya';
+    src: url('../fonts/Pincoya/pincoyablack-webfont.woff2') format('woff2'),
+         url('../fonts/Pincoya/pincoyablack-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+.card{
+background-color:orangered;
+display:flex;
+justify-content: center;
+align-items: center;
+margin:10px;
+border:1px solid white;
+cursor: pointer;
+}
+img{
+    width:200px;
+    height:200px;
+    object-fit: contain;  /* Keeps the image's aspect ratio */
+  image-rendering: pixelated; 
+}
+.board{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr ;
+    height:96vh;
+    width:70vw;
+    gap:15px;
+    margin:15px;
+}
+.app{
+    height:inherit;
+}
+table, th, td {
+      border: 1px solid black;
+}
+table{
+    height:100px;
+    width:80%;
+    font-size:20px;
+    background-color: yellow;
+}
+th,td{
+    width:50%;
+}
+#landing_page{
+    text-align: center;
+    height:inherit;
+    width:inherit;
+    margin:auto;
+    font-size: 90px;
+    background-color: royalblue;
+    color:white;
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;
+    flex-direction: column;
+     font-family: 'pincoya';
+}
+#landing_page button{
+    display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;
+    border:2px solid pink;
+    background-color: crimson;
+    color:white;
+    width:100px;
+    height:50px;
+    font-size:25px;
+    font-weight: 600;
+    border-radius:5px;
+    padding:10px;
+    margin:10px;
+}
+h1{
+    width:50vw;
+    line-height: 0.75;
+}
+h3{
+    text-align:center;
+}
+#playArea{
+   display:grid;
+   grid-template-columns: 1fr 4fr 1fr; 
+   background-color: royalblue;  
+}
+#msg{
+    margin:50px 10px;
+    height:30%;
+    background-color: aqua;
+}
+#msg p{
+    text-align: center;
+}
+.score{
+    margin:100px 10px;
+}
